@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>孔恒勇仔 · AI 模型测试 / 鸿蒙开发</title>
+<meta name="description" content="孔恒勇仔的个人站：AI 模型能力测试为主（同一道题对比各家 AI 的真实产出），鸿蒙开发为副，丐帮旧站怀旧存档。" />
+<link rel="canonical" href="https://konghengyongzai.dpdns.org/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="孔恒勇仔 · AI 模型测试 / 鸿蒙开发" />
+<meta property="og:description" content="AI 模型能力测试为主，鸿蒙开发为副，丐帮旧站怀旧存档。" />
+<meta property="og:url" content="https://konghengyongzai.dpdns.org/" />
+<meta name="keywords" content="AI 模型测试, AI 能力检测, 鸿蒙开发, HarmonyOS, 孔恒勇仔" />
+<link rel="icon" href="logo.jpg" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="./">
+      <span class="brand-mark">KH</span>
+      <span class="brand-text">孔恒勇仔</span>
+    </a>
+    <nav class="nav">
+      <a href="#ai" class="nav-link nav-link-primary">AI 模型测试</a>
+      <a href="harmony.html" class="nav-link">鸿蒙开发</a>
+      <a href="gaibang.html" class="nav-link nav-link-dim">丐帮 · 怀旧</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="hero-kicker">鸿蒙开发者 · AI 模型测试者</p>
+    <h1 class="hero-title">同一道题，<br />各家 AI 的真实产出</h1>
+    <p class="hero-desc">
+      我是孔恒勇仔。这里主要做一件事：把同一道题丢给不同 AI 模型，把它们的真实作品原样摆出来，
+      不修图、不美化、不排名。附带做鸿蒙开发。丐帮旧站还在，但只作怀旧存档。
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#ai">进入 AI 模型测试</a>
+      <a class="btn btn-ghost" href="harmony.html">鸿蒙开发</a>
+    </div>
+    <div class="hero-stats" id="heroStats">
+      <div class="stat"><b id="statTests">—</b><span>道测试题</span></div>
+      <div class="stat"><b id="statModels">—</b><span>个 AI 模型</span></div>
+      <div class="stat"><b id="statWorks">—</b><span>份作品</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="ai">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="section-kicker">主站 · AI 模型测试</p>
+        <h2 class="section-title">AI 能力检测</h2>
+      </div>
+      <a class="section-more" href="aibench/">进入完整检测站 →</a>
+    </div>
+    <p class="section-desc">
+      每道题都给各模型一次机会，作品原样呈现，浏览器直接打开就是最终效果。
+    </p>
+    <div class="test-grid" id="testGrid"><p class="loading">正在载入题目…</p></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="section-kicker">副站 · 鸿蒙开发</p>
+        <h2 class="section-title">鸿蒙开发</h2>
+      </div>
+      <a class="section-more" href="harmony.html">进入 →</a>
+    </div>
+    <p class="section-desc">
+      鸿蒙应用开发、ArkTS 实践、跨端适配与上架流程记录。
+    </p>
+    <div class="feature-grid">
+      <div class="feature"><h3>ArkTS 应用</h3><p>原生鸿蒙应用开发，Stage 模型、ArkUI 组件与状态管理。</p></div>
+      <div class="feature"><h3>跨端适配</h3><p>手机 / 平板 / 车机多形态布局适配与分布式能力实践。</p></div>
+      <div class="feature"><h3>上架与合规</h3><p>应用上架流程、隐私合规、备案等落地环节记录。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="section-kicker">存档 · 不再更新</p>
+        <h2 class="section-title">丐帮（怀旧）</h2>
+      </div>
+      <a class="section-more" href="https://gaibang.pages.dev/" target="_blank" rel="noopener">前往旧站 →</a>
+    </div>
+    <p class="section-desc">
+      2026 年之前的江湖记录，停更存档，仅供怀旧查阅。
+    </p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>孔恒勇仔 · AI 模型测试 / 鸿蒙开发</p>
+    <p class="footer-dim">丐帮旧站：<a href="https://gaibang.pages.dev/" target="_blank" rel="noopener">gaibang.pages.dev</a>（怀旧存档，不再更新）</p>
+  </div>
+</footer>
+
+<script src="aibench/data.js"></script>
+<script>
+(function () {
+  var d = window.AIBENCH;
+  if (!d || !d.tests) return;
+  var totalWorks = 0;
+  d.models.forEach(function (m) { totalWorks += Object.keys(m.works || {}).length; });
+  document.getElementById("statTests").textContent = d.tests.length;
+  document.getElementById("statModels").textContent = d.models.length;
+  document.getElementById("statWorks").textContent = totalWorks;
+
+  var grid = document.getElementById("testGrid");
+  grid.innerHTML = d.tests.map(function (t) {
+    var n = d.models.filter(function (m) { return m.works && m.works[t.id]; }).length;
+    var first = d.models.filter(function (m) { return m.works && m.works[t.id]; })[0];
+    var img = first ? (first.works[t.id] || "") : "";
+    return '<a class="test-card" href="aibench/t-' + t.id + '.html">' +
+      '<div class="test-thumb" style="background:' + (t.grad || "#1a1d26") + '">' +
+        '<span class="test-en">' + (t.en || "") + '</span>' +
+      '</div>' +
+      '<div class="test-body">' +
+        '<h3>' + t.name + '</h3>' +
+        '<p class="test-sub">' + (t.sub || "") + ' · ' + n + ' 个模型参与</p>' +
+      '</div></a>';
+  }).join("");
+})();
+</script>
+</body>
+</html>
