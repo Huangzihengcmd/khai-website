@@ -58,10 +58,15 @@ button{font:inherit}
 :root[data-theme="light"] .ctrl:hover{border-color:rgba(0,0,0,.25)}
 .ctrl svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 
-/* ---------- 首屏 ---------- */
-.hero{max-width:var(--maxw);margin:0 auto;padding:104px 22px 0;text-align:center}
+/* ---------- 一屏舞台：整页只有这一屏，垂直居中 ---------- */
+.stage{
+  min-height:100vh;
+  display:flex;flex-direction:column;justify-content:center;
+  padding:92px 0 68px;
+}
+.hero{max-width:var(--maxw);margin:0 auto;padding:0 22px;text-align:center}
 .avatar{
-  width:126px;height:126px;margin:0 auto 30px;padding:5px;border-radius:50%;
+  width:112px;height:112px;margin:0 auto 26px;padding:5px;border-radius:50%;
   background:linear-gradient(145deg,#4a4a4a,#111 62%);
   box-shadow:0 0 0 1px rgba(255,255,255,.13),0 18px 44px rgba(0,0,0,.5);
 }
@@ -70,7 +75,7 @@ button{font:inherit}
   background:#060606;border:2px solid #ededed;overflow:hidden;
   display:flex;align-items:center;justify-content:center;
 }
-.avatar-inner span{font-family:Georgia,"Times New Roman",serif;font-size:47px;letter-spacing:-3px;color:#f2f2f2;line-height:1}
+.avatar-inner span{font-family:Georgia,"Times New Roman",serif;font-size:42px;letter-spacing:-3px;color:#f2f2f2;line-height:1}
 .hero-kicker{font-size:10.5px;letter-spacing:.3em;color:var(--dim);text-transform:uppercase;margin-bottom:18px}
 .site-title{font-size:clamp(46px,10.5vw,104px);font-weight:800;letter-spacing:-.055em;line-height:.95;color:var(--ink)}
 .hero-tag{font-size:clamp(13px,1.6vw,16px);color:var(--dim);margin-top:22px;letter-spacing:.04em}
@@ -78,11 +83,11 @@ button{font:inherit}
 
 /* ---------- 四宫格入口 ---------- */
 .cards{
-  max-width:var(--maxw);margin:54px auto 0;padding:0 22px;
+  max-width:var(--maxw);margin:48px auto 0;padding:0 22px;
   display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
 }
 .card{
-  min-height:196px;padding:20px 19px 22px;
+  min-height:184px;padding:20px 19px 22px;
   display:flex;flex-direction:column;
   border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);
   transition:transform .2s,border-color .2s,background .2s;
@@ -95,28 +100,7 @@ button{font:inherit}
 .card-desc{font-size:12.5px;line-height:1.65;color:var(--dim)}
 .card-dim{opacity:.68}
 
-/* ---------- 内容区 ---------- */
-.section{max-width:var(--maxw);margin:0 auto;padding:88px 22px 0}
-.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
-.section-num{font-size:11px;letter-spacing:.24em;color:var(--muted)}
-.section-title{font-size:26px;font-weight:700;letter-spacing:-.02em;margin-top:6px;line-height:1.2}
-.section-more{font-size:12.5px;color:var(--dim);white-space:nowrap;transition:color .2s}
-.section-more:hover{color:var(--ink)}
-.section-desc{font-size:13.5px;color:var(--dim);margin:-8px 0 24px;max-width:640px}
-
-.test-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:14px}
-.test-card{
-  display:block;border:1px solid var(--line);border-radius:var(--radius);
-  overflow:hidden;background:var(--panel);transition:transform .2s,border-color .2s;
-}
-.test-card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.2)}
-.test-thumb{aspect-ratio:21/9;display:flex;align-items:flex-end;padding:11px 13px}
-.test-en{font-size:11px;letter-spacing:.18em;color:rgba(255,255,255,.75);text-shadow:0 1px 6px rgba(0,0,0,.6)}
-.test-body{padding:14px 15px 16px}
-.test-body h3{font-size:15px;font-weight:600;margin-bottom:4px}
-.test-sub{font-size:12px;color:var(--dim)}
-.loading{color:var(--dim);font-size:13px}
-
+/* ---------- 内页小卡 ---------- */
 .feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
 .feature{padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
 .feature h3{font-size:15px;font-weight:600;margin-bottom:8px}
@@ -147,10 +131,8 @@ button{font:inherit}
   .cards{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:520px){
-  .hero{padding-top:92px}
+  .stage{min-height:auto;padding:88px 0 56px;justify-content:flex-start}
   .card{min-height:168px}
-  .section{padding-top:64px}
-  .section-head{align-items:flex-start;flex-direction:column;gap:8px}
 }
 @media (max-width:400px){
   .cards{grid-template-columns:1fr}
