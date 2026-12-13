@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# 图片与静态资源也允许抓取
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://konghengyongzai.dpdns.org/sitemap.xml
+Host: konghengyongzai.dpdns.org
