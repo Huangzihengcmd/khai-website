@@ -207,13 +207,13 @@ function render() {
       var dt = (m.dates || {})[t.id] || "";
       var isNew = daysAgo(dt) <= 14;
       return '<a class="model-tag' + (isNew ? " model-tag-new" : "") + '" href="works/' +
-             esc(m.works[t.id]) + '" target="_blank" rel="noopener">' +
+             esc(m.works[t.id]).replace(/\.html$/, "") + '" target="_blank" rel="noopener">' +
              esc(m.name) + "</a>";
     }).join("");
 
     return '<article class="card">' +
       '<div class="card-image-area" style="background:' + esc(t.grad) + ';" ' +
-           'onclick="location.href=\'test.html?id=' + encodeURIComponent(t.id) + '\'">' +
+           'onclick="location.href=\'test?id=' + encodeURIComponent(t.id) + '\'">' +
         '<div style="display:flex;flex-direction:column;align-items:center;">' +
           '<div class="en">' + esc(t.en) + "</div>" +
           '<div class="sub">' + esc(t.sub) + "</div>" +
@@ -221,7 +221,7 @@ function render() {
       "</div>" +
       '<div class="card-content">' +
         '<div class="card-header">' +
-          '<h2 class="card-title"><a href="test.html?id=' + encodeURIComponent(t.id) + '">' +
+          '<h2 class="card-title"><a href="test?id=' + encodeURIComponent(t.id) + '">' +
             esc(t.name) + "</a>" + badge + "</h2>" +
         "</div>" +
         '<p class="card-desc">' + esc(t.prompt || "（说明原文缺失）") + "</p>" +
