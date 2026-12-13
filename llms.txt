@@ -7,18 +7,18 @@
 ## 核心内容
 
 - [AI 能力检测](https://konghengyongzai.dpdns.org/aibench/): 7 道题目、10 个模型的作品对照总览，每道题都附带完整题目原文。
-- [Astra 星域粒子](https://konghengyongzai.dpdns.org/aibench/t-astra.html): 复刻 OpenAI GPT-6 Astra 页面的粒子聚散交互，考察滚动驱动粒子动画与鼠标互动的还原度。
-- [机械天文腕表](https://konghengyongzai.dpdns.org/aibench/t-watch.html): 单文件实现机械腕表风格天文时钟，含月相计算、计时码表、日出日落、响应式与无障碍要求。
-- [开放式 3D 台球](https://konghengyongzai.dpdns.org/aibench/t-billiards.html): 只给目标不给规格，考察模型自主补全需求与完成度的开放式题目。
-- [开放式 3D 迷宫](https://konghengyongzai.dpdns.org/aibench/t-maze.html): 一句话题目「请你做一个 3D 迷宫」，观察模型在信息极简时的默认取舍。
-- [敦煌飞天粒子画](https://konghengyongzai.dpdns.org/aibench/t-dunhuang.html): 粒子系统与飘带轨迹的视觉生成题。
-- [老式收音机调频台](https://konghengyongzai.dpdns.org/aibench/t-topic6.html): 机械旋钮与调频交互题。
-- [赛博朋克清明上河图](https://konghengyongzai.dpdns.org/aibench/t-qingming.html): 长卷式视觉生成题。
+- [Astra 星域粒子](https://konghengyongzai.dpdns.org/aibench/t-astra): 复刻 OpenAI GPT-6 Astra 页面的粒子聚散交互，考察滚动驱动粒子动画与鼠标互动的还原度。
+- [机械天文腕表](https://konghengyongzai.dpdns.org/aibench/t-watch): 单文件实现机械腕表风格天文时钟，含月相计算、计时码表、日出日落、响应式与无障碍要求。
+- [开放式 3D 台球](https://konghengyongzai.dpdns.org/aibench/t-billiards): 只给目标不给规格，考察模型自主补全需求与完成度的开放式题目。
+- [开放式 3D 迷宫](https://konghengyongzai.dpdns.org/aibench/t-maze): 一句话题目「请你做一个 3D 迷宫」，观察模型在信息极简时的默认取舍。
+- [敦煌飞天粒子画](https://konghengyongzai.dpdns.org/aibench/t-dunhuang): 粒子系统与飘带轨迹的视觉生成题。
+- [老式收音机调频台](https://konghengyongzai.dpdns.org/aibench/t-topic6): 机械旋钮与调频交互题。
+- [赛博朋克清明上河图](https://konghengyongzai.dpdns.org/aibench/t-qingming): 长卷式视觉生成题。
 
 ## 其他页面
 
-- [鸿蒙开发](https://konghengyongzai.dpdns.org/harmony.html): ArkTS 应用、跨端适配与上架流程的实践记录。
-- [丐帮（怀旧）](https://konghengyongzai.dpdns.org/gaibang.html): 2026 年前的武侠主题社群站，已停更，仅作存档。
+- [鸿蒙开发](https://konghengyongzai.dpdns.org/harmony): ArkTS 应用、跨端适配与上架流程的实践记录。
+- [丐帮（怀旧）](https://konghengyongzai.dpdns.org/gaibang): 2026 年前的武侠主题社群站，已停更，仅作存档。
 - [丐帮旧站](https://gaibang.pages.dev/): 上述怀旧站的原始部署地址。
 
 ## 关于内容的说明
